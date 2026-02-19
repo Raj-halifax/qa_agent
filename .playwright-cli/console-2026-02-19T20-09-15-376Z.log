@@ -1,0 +1,23 @@
+[     472ms] [WARNING] 'state' should be a method that returns an object in store/shared.js @ https://autosyncmotors.motocommerce.ca/_nuxt/2e8fd22.js:0
+[     929ms] [WARNING] [OPTIMIZELY] - WARN  2026-02-19T20:09:16.304Z Invalid eventBatchSize undefined, defaulting to 10 @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[     929ms] [WARNING] [OPTIMIZELY] - WARN  2026-02-19T20:09:16.305Z Invalid eventFlushInterval undefined, defaulting to 1000 @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[    1043ms] TypeError: Object prototype may only be an Object or null: undefined
+    at setPrototypeOf (<anonymous>)
+    at o (https://autosyncmotors.motocommerce.ca/_nuxt/f68b72e.js:2:9805)
+    at https://autosyncmotors.motocommerce.ca/_nuxt/1d11295.js:1:51076
+    at 2345 (https://autosyncmotors.motocommerce.ca/_nuxt/1d11295.js:1:51709)
+    at n (https://autosyncmotors.motocommerce.ca/_nuxt/090e0ce.js:1:578)
+    at nrWrapper (https://autosyncmotors.motocommerce.ca/monitoring/newrelic.js:4:29525)
+[    1073ms] [WARNING] @import rules are not allowed here. See https://github.com/WICG/construct-stylesheets/issues/119#issuecomment-588352418. @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[    1074ms] [WARNING] @import rules are not allowed here. See https://github.com/WICG/construct-stylesheets/issues/119#issuecomment-588352418. @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[    1074ms] [WARNING] @import rules are not allowed here. See https://github.com/WICG/construct-stylesheets/issues/119#issuecomment-588352418. @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[    1199ms] [WARNING] @import rules are not allowed here. See https://github.com/WICG/construct-stylesheets/issues/119#issuecomment-588352418. @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[    1566ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://checkout-prod.autosync.cloud/api/web-components/cache-reset?:0
+[    2682ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://checkout-prod.autosync.cloud/api/web-components/cache-reset?:0
+[    4761ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://checkout-prod.autosync.cloud/api/web-components/cache-reset?:0
+[    4761ms] [ERROR] {level: error, serviceType: client, eventCode: cache_cleanup, scope: cache, serviceName: Web components} Error fetching data from cache-reset endpoint. @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[    4937ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://checkout-prod.autosync.cloud/api/dealership/web-components-settings?:0
+[    4938ms] [ERROR] {level: error, serviceType: client, eventCode: request, scope: global, serviceName: Web components} Error fetching data in atsDealership store @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[    4942ms] [WARNING] @import rules are not allowed here. See https://github.com/WICG/construct-stylesheets/issues/119#issuecomment-588352418. @ https://autosyncmotors.motocommerce.ca/_nuxt/1f4527c.js:1
+[    4974ms] [ERROR] Refused to apply style from 'https://autosyncmotors.motocommerce.ca/font/icon.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://autosyncmotors.motocommerce.ca/en/details/5863529?location=M5P%202N7:0
+[    4975ms] [ERROR] Refused to apply style from 'https://autosyncmotors.motocommerce.ca/icon-root.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://autosyncmotors.motocommerce.ca/en/details/5863529?location=M5P%202N7:0

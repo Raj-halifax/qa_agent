@@ -1,0 +1,16 @@
+# Online resources – Confluence, JIRA, etc.
+# The QA Agent reads this file and uses Atlassian MCP to fetch content from these URLs
+# when analyzing requirements, gaps, or generating test requirements.
+# Add your links below; no need to paste them in every chat.
+
+online_resources: []
+# Example:
+# online_resources:
+#   - title: Product overview
+#     url: https://your-domain.atlassian.net/wiki/spaces/PROD/pages/123456/Product+Overview
+#     type: confluence
+#     purpose: Main product context for requirements and gap analysis
+#   - title: Feature X spec
+#     url: https://your-domain.atlassian.net/wiki/spaces/PROD/pages/789012/Feature+X
+#     type: confluence
+#     purpose: Feature spec for test requirements

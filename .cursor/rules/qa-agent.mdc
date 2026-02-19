@@ -29,6 +29,7 @@ When the user wants to provide extra docs, web page data (e.g. from Playwright C
 
 1. **Workspace folder for QA context**
    - **`qa-context/`** in the project root (preferred): PRDs, app docs, sitemaps, flow descriptions, exported Playwright CLI output (e.g. recorded pages, flows, screenshots, or JSON/MD exports). The agent should read and use anything here when analyzing requirements, gaps, and regression.
+   - **`qa-context/online-resources/`** – Central list of **online links** (Confluence, JIRA). Read the link list (e.g. **`qa-context/online-resources/links.yml`**) and use **Atlassian MCP** to fetch content from each URL in that list when gathering context for requirement analysis, gap identification, or test requirements. This avoids the user pasting the same links in every chat. If the list is empty or the file is missing, skip fetching; otherwise fetch and use the content alongside other qa-context files.
    - If the project uses **`docs/`** or **`context/`** for the same purpose, treat that as the extra-context location when the user says they’ve put docs or Playwright data there.
 
 2. **Files the user attaches or @-mentions in chat**
